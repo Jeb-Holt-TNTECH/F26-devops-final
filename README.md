@@ -47,5 +47,3 @@ curl -i http://localhost:3000/GENERATED_ID
 # 5: HTTP 400 and JSON error
 curl -i -X POST http://localhost:3000/api/shorten -H 'Content-Type: application/json' -d '{"url":"not-a-url"}'
 ```
-
-The supplied server does not include the `existing` field described in the exam; status codes and matching short URLs demonstrate duplicate prevention without modifying the source. Links are stored in memory and lost when the container restarts.
