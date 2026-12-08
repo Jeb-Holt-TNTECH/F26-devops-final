@@ -43,7 +43,6 @@ curl -i -X POST http://localhost:3000/api/shorten -H 'Content-Type: application/
 # 3: HTTP 200 and the same shortened URL
 curl -i -X POST http://localhost:3000/api/shorten -H 'Content-Type: application/json' -d '{"url":"https://example.com"}'
 # 4: HTTP 302, Location: https://example.com/
-# Replace GENERATED_ID with the actual code from test 2.
 curl -i http://localhost:3000/GENERATED_ID
 # 5: HTTP 400 and JSON error
 curl -i -X POST http://localhost:3000/api/shorten -H 'Content-Type: application/json' -d '{"url":"not-a-url"}'

@@ -3,7 +3,7 @@
   hosts: webservers
   become: true
   vars:
-    repo_url: https://github.com/YOUR_USERNAME/F26-devops-final.git
+    repo_url: https://github.com/Jeb-Holt-TNTECH/F26-devops-final.git
     repo_branch: master
     app_directory: /opt/url-shortener
     app_port: 3000
