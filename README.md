@@ -11,7 +11,7 @@ curl -i http://localhost:3000/
 docker rm -f url-shortener
 ```
 
-The Dockerfile retains the Node image tag specified in the supplied template. Confirm that this tag is available before deployment.
+The Dockerfile uses Node.js 24 LTS, which is compatible with the application's Express dependency.
 
 ## Ansible deployment
 
